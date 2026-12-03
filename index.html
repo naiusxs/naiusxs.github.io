@@ -1,238 +1,570 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NaiusX · Portfolio Web</title>
-    <meta name="description" content="Portfolio de Bracho — NaiusX. Desarrollador web especializado en e-commerce, plataformas y branding digital.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NaiusX · Desarrollo Web Colombia</title>
+  <meta name="description" content="Bracho — NaiusX. Desarrollador web freelance en Colombia. Sitios web, e-commerce, sistemas, bots IA y automatización.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="cursor" aria-hidden="true"></div>
-    <div class="cursor-follower" aria-hidden="true"></div>
+  <!-- NAV -->
+  <nav class="nav">
+    <span class="nav-logo">NX</span>
+    <div class="nav-links">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#contacto">Contacto</a>
+      <a href="https://github.com/naiusxs" target="_blank" rel="noopener" class="nav-gh">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </nav>
 
-    <nav class="nav">
-        <span class="nav-logo">NX</span>
-        <a href="https://github.com/naiusxs" target="_blank" rel="noopener" class="nav-gh">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
-            </svg>
-            GitHub
-        </a>
-    </nav>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="hero-eyebrow">Desarrollador Web Freelance · Colombia</p>
+      <h1 class="hero-title">
+        <span class="title-line">Bracho</span>
+        <span class="title-line is-accent">NaiusX</span>
+      </h1>
+      <p class="hero-sub">Construyo sitios web, sistemas, e-commerce y automatizaciones que realmente funcionan para tu negocio.</p>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-n">15+</span><span class="stat-l">Proyectos</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><span class="stat-n">5+</span><span class="stat-l">E-Commerce</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><span class="stat-n">3+</span><span class="stat-l">Sistemas POS</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><span class="stat-n">2+</span><span class="stat-l">Bots IA</span></div>
+      </div>
+      <div class="hero-actions">
+        <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+        <a href="#servicios" class="btn-secondary">Ver precios</a>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true">
+      <span>scroll</span>
+      <div class="scroll-bar"></div>
+    </div>
+  </section>
 
-    <!-- ======= HERO ======= -->
-    <section class="hero">
-        <div class="hero-grid" aria-hidden="true"></div>
-        <div class="hero-glow" aria-hidden="true"></div>
+  <!-- STACK -->
+  <section class="stack-section">
+    <p class="stack-label">Tecnologías que manejo</p>
+    <div class="stack-track">
+      <div class="stack-items">
+        <span>React</span><span>Node.js</span><span>Astro</span><span>PostgreSQL</span><span>Shopify</span><span>Docker</span><span>Tailwind CSS</span><span>TypeScript</span><span>Express</span><span>Socket.IO</span><span>Python</span><span>Luau</span>
+        <span>React</span><span>Node.js</span><span>Astro</span><span>PostgreSQL</span><span>Shopify</span><span>Docker</span><span>Tailwind CSS</span><span>TypeScript</span><span>Express</span><span>Socket.IO</span><span>Python</span><span>Luau</span>
+      </div>
+    </div>
+  </section>
 
-        <div class="hero-inner">
-            <p class="hero-eyebrow">Desarrollador Web · Portfolio</p>
-            <h1 class="hero-title">
-                <span class="title-line">Bracho</span>
-                <span class="title-line is-accent">NaiusX</span>
-            </h1>
-            <p class="hero-sub">Diseño y desarrollo experiencias web que convierten.</p>
-            <div class="hero-stats">
-                <div class="stat">
-                    <span class="stat-n">6</span>
-                    <span class="stat-l">Proyectos</span>
-                </div>
-                <div class="stat-sep"></div>
-                <div class="stat">
-                    <span class="stat-n">3+</span>
-                    <span class="stat-l">E-Commerce</span>
-                </div>
-                <div class="stat-sep"></div>
-                <div class="stat">
-                    <span class="stat-n">∞</span>
-                    <span class="stat-l">Creatividad</span>
-                </div>
-            </div>
-        </div>
-
-        <div class="scroll-cue" aria-hidden="true">
-            <span>scroll</span>
-            <div class="scroll-bar"></div>
-        </div>
-    </section>
-
-    <!-- ======= SECTION LABEL ======= -->
-    <div class="section-label">
-        <span class="label-text">Proyectos seleccionados</span>
-        <div class="label-line"></div>
+  <!-- PROJECTS -->
+  <section class="projects-section" id="proyectos">
+    <div class="section-header">
+      <span class="section-eyebrow">Trabajo seleccionado</span>
+      <h2 class="section-title">Proyectos</h2>
     </div>
 
-    <!-- ======= PROJECTS ======= -->
-    <main class="projects">
+    <!-- FILTER -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="web">Sitios Web</button>
+      <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+      <button class="filter-btn" data-filter="sistema">Sistemas</button>
+      <button class="filter-btn" data-filter="ia">IA & Bots</button>
+      <button class="filter-btn" data-filter="auto">Automatización</button>
+    </div>
 
-        <!-- 01 ClamCams -->
-        <article class="project">
-            <div class="proj-content">
-                <span class="proj-num">01</span>
-                <div class="proj-chips">
-                    <span class="chip">Livestream</span>
-                    <span class="chip">Tokens</span>
-                    <span class="chip">Web App</span>
-                </div>
-                <h2 class="proj-title">ClamCams</h2>
-                <p class="proj-desc">Plataforma de transmisión en vivo con sistema de monetización por tokens. Los espectadores interactúan y recompensan a los creadores en tiempo real.</p>
-                <a href="https://clamcams.com" target="_blank" rel="noopener" class="proj-link">
-                    Ver proyecto
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <path d="M7 17L17 7M7 7h10v10"/>
-                    </svg>
-                </a>
-            </div>
-            <div class="proj-visual" style="--ga:#0f1923;--gb:#1a3a5c;">
-                <img src="screenshots/clamcams.jpg"
-                     alt="ClamCams preview" loading="lazy" onerror="this.style.opacity=0">
-                <div class="visual-label"><span>clamcams.com</span></div>
-            </div>
-        </article>
+    <div class="projects-grid">
 
-        <!-- 02 Zamira.me -->
-        <article class="project">
-            <div class="proj-content">
-                <span class="proj-num">02</span>
-                <div class="proj-chips">
-                    <span class="chip">E-Commerce</span>
-                    <span class="chip">Esotérico</span>
-                    <span class="chip">Shopify</span>
-                </div>
-                <h2 class="proj-title">Zamira.me</h2>
-                <p class="proj-desc">Tienda online de productos esotéricos con identidad visual mística y experiencia de compra fluida. Diseñada para conectar con su audiencia espiritual.</p>
-                <a href="https://zamira.me" target="_blank" rel="noopener" class="proj-link">
-                    Ver proyecto
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <path d="M7 17L17 7M7 7h10v10"/>
-                    </svg>
-                </a>
-            </div>
-            <div class="proj-visual" style="--ga:#1a0a2e;--gb:#3d1c6e;">
-                <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://zamira.me"
-                     alt="Zamira.me preview" loading="lazy" onerror="this.style.opacity=0">
-                <div class="visual-label"><span>zamira.me</span></div>
-            </div>
-        </article>
-
-        <!-- 03 Twenty-Nine-S -->
-        <article class="project">
-            <div class="proj-content">
-                <span class="proj-num">03</span>
-                <div class="proj-chips">
-                    <span class="chip">Branding</span>
-                    <span class="chip">Colores</span>
-                    <span class="chip">Identidad</span>
-                </div>
-                <h2 class="proj-title">Twenty-Nine S</h2>
-                <p class="proj-desc">Presentación web de paleta de colores y cumplimiento de marca. Guía visual interactiva que define los estándares cromáticos e identidad de la marca.</p>
-                <a href="https://naiusxs.github.io/twenty-nine-s/" target="_blank" rel="noopener" class="proj-link">
-                    Ver proyecto
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <path d="M7 17L17 7M7 7h10v10"/>
-                    </svg>
-                </a>
-            </div>
-            <div class="proj-visual" style="--ga:#1c1a0a;--gb:#3d3a1c;">
-                <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://naiusxs.github.io/twenty-nine-s/"
-                     alt="Twenty-Nine-S preview" loading="lazy" onerror="this.style.opacity=0">
-                <div class="visual-label"><span>twenty-nine-s</span></div>
-            </div>
-        </article>
-
-        <!-- 04 Manual Identidad AYB -->
-        <article class="project">
-            <div class="proj-content">
-                <span class="proj-num">04</span>
-                <div class="proj-chips">
-                    <span class="chip">Branding</span>
-                    <span class="chip">Manual</span>
-                    <span class="chip">Web Design</span>
-                </div>
-                <h2 class="proj-title">Manual AYB</h2>
-                <p class="proj-desc">Manual de identidad corporativa convertido en experiencia web interactiva. Documenta los lineamientos visuales y de marca de la empresa AYB.</p>
-                <a href="https://naiusxs.github.io/manual-identidad-ayb/" target="_blank" rel="noopener" class="proj-link">
-                    Ver proyecto
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <path d="M7 17L17 7M7 7h10v10"/>
-                    </svg>
-                </a>
-            </div>
-            <div class="proj-visual" style="--ga:#0a1a1a;--gb:#1c3d3d;">
-                <img src="screenshots/manual-ayb.jpg"
-                     alt="Manual Identidad AYB preview" loading="lazy" onerror="this.style.opacity=0">
-                <div class="visual-label"><span>manual-identidad-ayb</span></div>
-            </div>
-        </article>
-
-        <!-- 05 Shopify Electrónica -->
-        <article class="project">
-            <div class="proj-content">
-                <span class="proj-num">05</span>
-                <div class="proj-chips">
-                    <span class="chip">E-Commerce</span>
-                    <span class="chip">Electrónica</span>
-                    <span class="chip">Shopify</span>
-                </div>
-                <h2 class="proj-title">Tienda Electrónica</h2>
-                <p class="proj-desc">E-commerce de productos electrónicos sobre Shopify. Diseño orientado a la conversión con catálogo optimizado y flujo de compra sin fricciones.</p>
-                <a href="https://ryq72v-pm.myshopify.com/" target="_blank" rel="noopener" class="proj-link">
-                    Ver proyecto
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <path d="M7 17L17 7M7 7h10v10"/>
-                    </svg>
-                </a>
-            </div>
-            <div class="proj-visual" style="--ga:#0a1a0a;--gb:#1c3d1c;">
-                <img src="https://image.thum.io/get/width/1200/crop/800/noanimate/https://ryq72v-pm.myshopify.com/"
-                     alt="Tienda Electrónica Shopify preview" loading="lazy" onerror="this.style.opacity=0">
-                <div class="visual-label"><span>shopify · electrónica</span></div>
-            </div>
-        </article>
-
-        <!-- 06 Yve Armenia -->
-        <article class="project">
-            <div class="proj-content">
-                <span class="proj-num">06</span>
-                <div class="proj-chips">
-                    <span class="chip">E-Commerce</span>
-                    <span class="chip">Productos</span>
-                    <span class="chip">Web</span>
-                </div>
-                <h2 class="proj-title">Yve Armenia</h2>
-                <p class="proj-desc">Tienda online con identidad de marca propia. Plataforma de venta pensada para la experiencia del usuario y la visibilidad de cada producto.</p>
-                <a href="https://yvearmenia.com/" target="_blank" rel="noopener" class="proj-link">
-                    Ver proyecto
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                        <path d="M7 17L17 7M7 7h10v10"/>
-                    </svg>
-                </a>
-            </div>
-            <div class="proj-visual" style="--ga:#1a0f0a;--gb:#3d1c0f;">
-                <img src="screenshots/yve-armenia.jpg"
-                     alt="Yve Armenia preview" loading="lazy" onerror="this.style.opacity=0">
-                <div class="visual-label"><span>yvearmenia.com</span></div>
-            </div>
-        </article>
-
-    </main>
-
-    <!-- ======= FOOTER ======= -->
-    <footer class="footer">
-        <div class="footer-left">
-            <span class="footer-brand">Bracho — NaiusX</span>
-            <span class="footer-copy">Desarrollador Web · 2025</span>
+      <!-- ETHERA SHOPIFY -->
+      <article class="proj-card" data-cat="ecommerce">
+        <div class="proj-visual ethera-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">Shopify Theme</span>
+          </div>
         </div>
-        <a href="https://github.com/naiusxs" target="_blank" rel="noopener" class="footer-gh">GitHub →</a>
-    </footer>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">E-Commerce</span>
+            <div class="proj-chips">
+              <span class="chip">Shopify</span>
+              <span class="chip">Liquid</span>
+              <span class="chip">Branding</span>
+            </div>
+          </div>
+          <h3 class="proj-name">ETHERA</h3>
+          <p class="proj-desc">Tienda Shopify completa para marca de productos naturales colombiana. Tema custom, integración con colecciones, SEO local y experiencia de marca premium.</p>
+          <a href="https://github.com/naiusxs/landing-ethera" target="_blank" rel="noopener" class="proj-link">Ver repo →</a>
+        </div>
+      </article>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="main.js"></script>
+      <!-- IDM -->
+      <article class="proj-card" data-cat="web">
+        <div class="proj-visual idm-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">Astro + Tailwind</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">Sitio Institucional B2B</span>
+            <div class="proj-chips">
+              <span class="chip">Astro</span>
+              <span class="chip">Tailwind</span>
+              <span class="chip">CMS</span>
+            </div>
+          </div>
+          <h3 class="proj-name">IDM — Integral de Maquilas</h3>
+          <p class="proj-desc">Sitio institucional B2B para laboratorio de maquila en Cali. Contenido editable sin código, comparativo de competidores, flujo de conversión por WhatsApp.</p>
+          <a href="https://github.com/naiusxs/idm-web" target="_blank" rel="noopener" class="proj-link">Ver repo →</a>
+        </div>
+      </article>
+
+      <!-- NUVO / SISTEMA RESTAURANTE -->
+      <article class="proj-card featured" data-cat="sistema">
+        <div class="proj-visual nuvo-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">React + Node.js</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">Sistema POS · Multi-negocio</span>
+            <div class="proj-chips">
+              <span class="chip">React</span>
+              <span class="chip">Node.js</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">Docker</span>
+              <span class="chip">Socket.IO</span>
+            </div>
+          </div>
+          <h3 class="proj-name">NUVO — Sistema POS</h3>
+          <p class="proj-desc">Monorepo multi-tenant para restaurantes y negocios. Un solo despliegue atiende múltiples locales con Row Level Security. Módulos: admin, caja, pedidos y cocina en tiempo real.</p>
+          <span class="proj-link muted">Proyecto privado</span>
+        </div>
+      </article>
+
+      <!-- CLUB VIAJEROS VIP -->
+      <article class="proj-card" data-cat="sistema">
+        <div class="proj-visual club-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">Web App</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">Plataforma Web</span>
+            <div class="proj-chips">
+              <span class="chip">Autenticación</span>
+              <span class="chip">Pagos</span>
+              <span class="chip">Panel Admin</span>
+            </div>
+          </div>
+          <h3 class="proj-name">Club Viajeros VIP · QuoVadis</h3>
+          <p class="proj-desc">Registro de afiliados, autenticación segura y panel de administración con integración de pagos para club de viajeros.</p>
+          <span class="proj-link muted">Proyecto privado</span>
+        </div>
+      </article>
+
+      <!-- SIPRODACA -->
+      <article class="proj-card featured" data-cat="sistema">
+        <div class="proj-visual sipro-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">Sistema ERP</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">Sistema de Gestión</span>
+            <div class="proj-chips">
+              <span class="chip">SQL</span>
+              <span class="chip">Backend</span>
+              <span class="chip">Reportes</span>
+            </div>
+          </div>
+          <h3 class="proj-name">SIPRODACA</h3>
+          <p class="proj-desc">Análisis, rediseño e implementación de sistema de gestión empresarial. Migraciones SQL, seguridad, reportes y nueva UI. Proyecto de auditoría y modernización.</p>
+          <span class="proj-link muted">Proyecto privado</span>
+        </div>
+      </article>
+
+      <!-- BANCAMIGA CONECTA -->
+      <article class="proj-card" data-cat="web">
+        <div class="proj-visual banca-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">Vanilla JS</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">Aplicación Web</span>
+            <div class="proj-chips">
+              <span class="chip">HTML/CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">Fintech</span>
+            </div>
+          </div>
+          <h3 class="proj-name">Bancamiga Conecta</h3>
+          <p class="proj-desc">Aplicación web para plataforma bancaria venezolana. Interfaz de gestión financiera y conectividad de servicios.</p>
+          <a href="https://github.com/naiusxs/bancamiga-conecta" target="_blank" rel="noopener" class="proj-link">Ver repo →</a>
+        </div>
+      </article>
+
+      <!-- ORBITA -->
+      <article class="proj-card" data-cat="sistema">
+        <div class="proj-visual orbita-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">Infraestructura</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">Sistema · Infraestructura</span>
+            <div class="proj-chips">
+              <span class="chip">Scripts</span>
+              <span class="chip">Docs</span>
+              <span class="chip">Backend</span>
+            </div>
+          </div>
+          <h3 class="proj-name">ORBITA</h3>
+          <p class="proj-desc">Sistema de administración e infraestructura con documentación técnica, scripts de automatización y análisis de seguridad.</p>
+          <span class="proj-link muted">Proyecto privado</span>
+        </div>
+      </article>
+
+      <!-- BOTIA / AGENTE IA -->
+      <article class="proj-card featured" data-cat="ia">
+        <div class="proj-visual botia-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">IA · Agente de Ventas</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">IA & Automatización</span>
+            <div class="proj-chips">
+              <span class="chip">IA</span>
+              <span class="chip">WhatsApp</span>
+              <span class="chip">Ventas</span>
+            </div>
+          </div>
+          <h3 class="proj-name">BOTIA — Agente IA de Ventas</h3>
+          <p class="proj-desc">Agente de ventas con inteligencia artificial para automatizar respuestas, calificar leads y cerrar ventas por WhatsApp sin intervención humana.</p>
+          <span class="proj-link muted">Proyecto privado</span>
+        </div>
+      </article>
+
+      <!-- CHAT EMPRESARIAL / CHATWOOT -->
+      <article class="proj-card" data-cat="ia">
+        <div class="proj-visual chat-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">Chatwoot · API</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">Integración IA</span>
+            <div class="proj-chips">
+              <span class="chip">Chatwoot</span>
+              <span class="chip">Ruby</span>
+              <span class="chip">Webhooks</span>
+            </div>
+          </div>
+          <h3 class="proj-name">Chat Empresarial · IDM</h3>
+          <p class="proj-desc">Implementación completa de Chatwoot para soporte empresarial. Integración con Instagram, Facebook y WhatsApp Business API, webhooks y análisis de rentabilidad.</p>
+          <span class="proj-link muted">Proyecto privado</span>
+        </div>
+      </article>
+
+      <!-- SCRAPPING US3 -->
+      <article class="proj-card" data-cat="auto">
+        <div class="proj-visual scraping-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">Scraping · Python</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">Automatización</span>
+            <div class="proj-chips">
+              <span class="chip">Python</span>
+              <span class="chip">Web Scraping</span>
+              <span class="chip">Datos</span>
+            </div>
+          </div>
+          <h3 class="proj-name">Scraping US3</h3>
+          <p class="proj-desc">Extracción automatizada de datos para US3 Studio. Scraping inteligente, limpieza de datos y exportación estructurada para análisis de negocio.</p>
+          <span class="proj-link muted">Proyecto privado</span>
+        </div>
+      </article>
+
+      <!-- GYSFLY SISTEMA -->
+      <article class="proj-card" data-cat="sistema">
+        <div class="proj-visual gys-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">Sistema de Gestión</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">Sistema Empresarial</span>
+            <div class="proj-chips">
+              <span class="chip">Ventas</span>
+              <span class="chip">Cobros</span>
+              <span class="chip">Caja</span>
+            </div>
+          </div>
+          <h3 class="proj-name">GYS Fly — Gestión de Ventas</h3>
+          <p class="proj-desc">Sistema de gestión de ventas, cobros y caja para empresa de logística aérea. Control de clientes, cuentas por cobrar y reportes financieros.</p>
+          <span class="proj-link muted">Proyecto privado</span>
+        </div>
+      </article>
+
+      <!-- LANDING ETHERA INOFEM -->
+      <article class="proj-card" data-cat="web">
+        <div class="proj-visual inofem-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">Landing Page</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">Landing Page</span>
+            <div class="proj-chips">
+              <span class="chip">HTML/CSS</span>
+              <span class="chip">JS</span>
+              <span class="chip">Shopify</span>
+            </div>
+          </div>
+          <h3 class="proj-name">Landing ETHERA · INOFEM</h3>
+          <p class="proj-desc">Landing page de producto para línea INOFEM de ETHERA, con integración directa a Shopify. Diseño orientado a conversión con animaciones y video.</p>
+          <a href="https://github.com/naiusxs/landing-ethera-inofem" target="_blank" rel="noopener" class="proj-link">Ver repo →</a>
+        </div>
+      </article>
+
+      <!-- SIMPOSIO UAM -->
+      <article class="proj-card" data-cat="web">
+        <div class="proj-visual simposio-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">Evento Web</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">Sitio de Evento</span>
+            <div class="proj-chips">
+              <span class="chip">HTML/CSS</span>
+              <span class="chip">JS</span>
+              <span class="chip">Responsive</span>
+            </div>
+          </div>
+          <h3 class="proj-name">Simposio UAM</h3>
+          <p class="proj-desc">Sitio web oficial para simposio académico de la Universidad Autónoma de Manizales. Programa, ponentes, registro y transmisión en vivo.</p>
+          <a href="https://github.com/naiusxs/simposio-uam" target="_blank" rel="noopener" class="proj-link">Ver repo →</a>
+        </div>
+      </article>
+
+      <!-- AURA -->
+      <article class="proj-card" data-cat="web">
+        <div class="proj-visual aura-bg">
+          <div class="proj-visual-inner">
+            <span class="proj-tech-badge">Web App</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-meta">
+            <span class="proj-cat">Aplicación Web</span>
+            <div class="proj-chips">
+              <span class="chip">React</span>
+              <span class="chip">Tailwind</span>
+              <span class="chip">Vite</span>
+            </div>
+          </div>
+          <h3 class="proj-name">Aura</h3>
+          <p class="proj-desc">Aplicación web moderna con interfaz React. UI orientada a experiencia de usuario, con diseño limpio y componentes reutilizables.</p>
+          <span class="proj-link muted">Proyecto privado</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SERVICIOS Y PRECIOS -->
+  <section class="services-section" id="servicios">
+    <div class="section-header">
+      <span class="section-eyebrow">Lo que hago</span>
+      <h2 class="section-title">Servicios & Precios</h2>
+      <p class="section-sub">Precios de referencia en el mercado colombiano. Cada proyecto se cotiza según su alcance real.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        </div>
+        <h3 class="service-name">Landing Page</h3>
+        <p class="service-desc">Página de aterrizaje diseñada para convertir visitantes en clientes. Responsive, rápida y con formulario o botón de acción directo.</p>
+        <div class="service-features">
+          <span>✓ Diseño custom</span>
+          <span>✓ Responsive</span>
+          <span>✓ SEO básico</span>
+          <span>✓ Entrega en 5–7 días</span>
+        </div>
+        <div class="service-price">
+          <span class="price-from">Desde</span>
+          <span class="price-amount">$1.500.000</span>
+          <span class="price-currency">COP</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+        </div>
+        <h3 class="service-name">Sitio Institucional / Empresarial</h3>
+        <p class="service-desc">Sitio web completo para tu empresa o marca. Múltiples secciones, contenido editable, blog opcional y optimización para buscadores.</p>
+        <div class="service-features">
+          <span>✓ Hasta 8 secciones</span>
+          <span>✓ Panel de contenido</span>
+          <span>✓ SEO avanzado</span>
+          <span>✓ Integración WhatsApp</span>
+        </div>
+        <div class="service-price">
+          <span class="price-from">Desde</span>
+          <span class="price-amount">$2.500.000</span>
+          <span class="price-currency">COP</span>
+        </div>
+      </div>
+
+      <div class="service-card highlight">
+        <div class="highlight-badge">Más solicitado</div>
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 01-8 0"/></svg>
+        </div>
+        <h3 class="service-name">Tienda E-Commerce / Shopify</h3>
+        <p class="service-desc">Tu tienda online lista para vender. Catálogo de productos, carrito, pagos en línea, gestión de inventario y pasarelas de pago colombianas.</p>
+        <div class="service-features">
+          <span>✓ Shopify o custom</span>
+          <span>✓ Pasarelas CO (PSE, Nequi)</span>
+          <span>✓ Gestión de inventario</span>
+          <span>✓ Integración redes sociales</span>
+        </div>
+        <div class="service-price">
+          <span class="price-from">Desde</span>
+          <span class="price-amount">$4.000.000</span>
+          <span class="price-currency">COP</span>
+        </div>
+      </div>
+
+      <div class="service-card highlight">
+        <div class="highlight-badge">Alta demanda</div>
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <h3 class="service-name">Sistema / Web App a Medida</h3>
+        <p class="service-desc">Aplicaciones web personalizadas para tu operación. POS, gestión de clientes, facturación, reportes, roles de usuario y paneles en tiempo real.</p>
+        <div class="service-features">
+          <span>✓ Base de datos propia</span>
+          <span>✓ Roles y permisos</span>
+          <span>✓ Reportes y dashboards</span>
+          <span>✓ Deploy en la nube</span>
+        </div>
+        <div class="service-price">
+          <span class="price-from">Desde</span>
+          <span class="price-amount">$8.000.000</span>
+          <span class="price-currency">COP</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        </div>
+        <h3 class="service-name">Bot IA / Agente de Ventas</h3>
+        <p class="service-desc">Automatiza tus ventas con un agente inteligente en WhatsApp o tu web. Califica leads, responde preguntas y cierra ventas las 24 horas.</p>
+        <div class="service-features">
+          <span>✓ WhatsApp Business API</span>
+          <span>✓ Entrenamiento a tu negocio</span>
+          <span>✓ Panel de seguimiento</span>
+          <span>✓ Integración CRM</span>
+        </div>
+        <div class="service-price">
+          <span class="price-from">Desde</span>
+          <span class="price-amount">$3.500.000</span>
+          <span class="price-currency">COP</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h3 class="service-name">Automatización & Scraping</h3>
+        <p class="service-desc">Scripts a medida para extraer datos, automatizar procesos repetitivos, integrar APIs y sincronizar información entre plataformas.</p>
+        <div class="service-features">
+          <span>✓ Python / Node.js</span>
+          <span>✓ Extracción de datos</span>
+          <span>✓ Integración de APIs</span>
+          <span>✓ Programación de tareas</span>
+        </div>
+        <div class="service-price">
+          <span class="price-from">Desde</span>
+          <span class="price-amount">$1.500.000</span>
+          <span class="price-currency">COP</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="pricing-note">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      <span>Los precios son de referencia. Escríbeme y te envío una cotización exacta para tu proyecto en menos de 24 horas.</span>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact-section" id="contacto">
+    <div class="contact-inner">
+      <span class="section-eyebrow">¿Tienes un proyecto?</span>
+      <h2 class="contact-title">Hablemos</h2>
+      <p class="contact-sub">Estoy disponible para proyectos freelance en Colombia y Latinoamérica. Respondo en menos de 24 horas.</p>
+      <div class="contact-actions">
+        <a href="https://wa.me/584145551234?text=Hola%20Bracho%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn-whatsapp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+        <a href="mailto:joelbracho.sw@gmail.com" class="btn-email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+          Email
+        </a>
+        <a href="https://github.com/naiusxs" target="_blank" rel="noopener" class="btn-github-contact">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>© 2026 NaiusX · Bracho. Hecho con código.</span>
+    <span class="footer-stack">React · Node.js · Astro · Shopify</span>
+  </footer>
+
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+  <script src="main.js"></script>
 </body>
 </html>
