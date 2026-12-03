@@ -7,551 +7,629 @@
   <meta name="description" content="Bracho — NaiusX. Desarrollador web freelance en Colombia. Sitios web, e-commerce, sistemas, bots IA y automatización.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <!-- NAV -->
   <nav class="nav">
-    <span class="nav-logo">NX</span>
+    <a href="#" class="nav-logo">NX<span class="logo-dot">.</span></a>
     <div class="nav-links">
       <a href="#proyectos">Proyectos</a>
       <a href="#servicios">Servicios</a>
       <a href="#contacto">Contacto</a>
       <a href="https://github.com/naiusxs" target="_blank" rel="noopener" class="nav-gh">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
         GitHub
       </a>
     </div>
+    <button class="nav-menu" aria-label="Menú">
+      <span></span><span></span>
+    </button>
   </nav>
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-grid" aria-hidden="true"></div>
-    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-noise" aria-hidden="true"></div>
     <div class="hero-inner">
-      <p class="hero-eyebrow">Desarrollador Web Freelance · Colombia</p>
-      <h1 class="hero-title">
-        <span class="title-line">Bracho</span>
-        <span class="title-line is-accent">NaiusX</span>
-      </h1>
-      <p class="hero-sub">Construyo sitios web, sistemas, e-commerce y automatizaciones que realmente funcionan para tu negocio.</p>
-      <div class="hero-stats">
-        <div class="stat"><span class="stat-n">15+</span><span class="stat-l">Proyectos</span></div>
-        <div class="stat-sep"></div>
-        <div class="stat"><span class="stat-n">5+</span><span class="stat-l">E-Commerce</span></div>
-        <div class="stat-sep"></div>
-        <div class="stat"><span class="stat-n">3+</span><span class="stat-l">Sistemas POS</span></div>
-        <div class="stat-sep"></div>
-        <div class="stat"><span class="stat-n">2+</span><span class="stat-l">Bots IA</span></div>
+      <div class="hero-tag">
+        <span class="tag-dot"></span>
+        Disponible para proyectos — Colombia &amp; Latam
       </div>
+      <h1 class="hero-title">
+        Desarrollo<br>
+        <span class="hero-title-outline">Digital</span><br>
+        que Vende.
+      </h1>
+      <p class="hero-sub">Sitios web, e-commerce, sistemas a medida, bots IA y automatización. Desde Colombia para toda Latinoamérica.</p>
       <div class="hero-actions">
-        <a href="#proyectos" class="btn-primary">Ver proyectos</a>
-        <a href="#servicios" class="btn-secondary">Ver precios</a>
+        <a href="#proyectos" class="btn-white">Ver proyectos</a>
+        <a href="#servicios" class="btn-outline">Ver precios →</a>
       </div>
     </div>
-    <div class="scroll-cue" aria-hidden="true">
-      <span>scroll</span>
-      <div class="scroll-bar"></div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">15+</span>
+        <span class="stat-txt">Proyectos<br>entregados</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">5+</span>
+        <span class="stat-txt">Tiendas<br>E-Commerce</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">3+</span>
+        <span class="stat-txt">Sistemas<br>empresariales</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">2+</span>
+        <span class="stat-txt">Agentes<br>IA activos</span>
+      </div>
     </div>
   </section>
 
-  <!-- STACK -->
-  <section class="stack-section">
-    <p class="stack-label">Tecnologías que manejo</p>
-    <div class="stack-track">
-      <div class="stack-items">
-        <span>React</span><span>Node.js</span><span>Astro</span><span>PostgreSQL</span><span>Shopify</span><span>Docker</span><span>Tailwind CSS</span><span>TypeScript</span><span>Express</span><span>Socket.IO</span><span>Python</span><span>Luau</span>
-        <span>React</span><span>Node.js</span><span>Astro</span><span>PostgreSQL</span><span>Shopify</span><span>Docker</span><span>Tailwind CSS</span><span>TypeScript</span><span>Express</span><span>Socket.IO</span><span>Python</span><span>Luau</span>
-      </div>
+  <!-- STACK TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker-track">
+      <span>React</span><span>Node.js</span><span>Astro</span><span>PostgreSQL</span><span>Shopify</span><span>Docker</span><span>Tailwind CSS</span><span>TypeScript</span><span>Express</span><span>Socket.IO</span><span>Python</span><span>Liquid</span>
+      <span>React</span><span>Node.js</span><span>Astro</span><span>PostgreSQL</span><span>Shopify</span><span>Docker</span><span>Tailwind CSS</span><span>TypeScript</span><span>Express</span><span>Socket.IO</span><span>Python</span><span>Liquid</span>
     </div>
-  </section>
+  </div>
 
   <!-- PROJECTS -->
   <section class="projects-section" id="proyectos">
-    <div class="section-header">
-      <span class="section-eyebrow">Trabajo seleccionado</span>
-      <h2 class="section-title">Proyectos</h2>
-    </div>
-
-    <!-- FILTER -->
-    <div class="filter-bar">
-      <button class="filter-btn active" data-filter="all">Todos</button>
-      <button class="filter-btn" data-filter="web">Sitios Web</button>
-      <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
-      <button class="filter-btn" data-filter="sistema">Sistemas</button>
-      <button class="filter-btn" data-filter="ia">IA & Bots</button>
-      <button class="filter-btn" data-filter="auto">Automatización</button>
+    <div class="sec-head">
+      <div class="sec-head-left">
+        <span class="sec-label">01 — Proyectos</span>
+        <h2 class="sec-title">Trabajo seleccionado</h2>
+      </div>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="web">Sitios Web</button>
+        <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+        <button class="filter-btn" data-filter="sistema">Sistemas</button>
+        <button class="filter-btn" data-filter="ia">IA & Bots</button>
+        <button class="filter-btn" data-filter="auto">Automatización</button>
+      </div>
     </div>
 
     <div class="projects-grid">
 
-      <!-- ETHERA SHOPIFY -->
-      <article class="proj-card" data-cat="ecommerce">
-        <div class="proj-visual ethera-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">Shopify Theme</span>
-          </div>
-        </div>
-        <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">E-Commerce</span>
-            <div class="proj-chips">
-              <span class="chip">Shopify</span>
-              <span class="chip">Liquid</span>
-              <span class="chip">Branding</span>
-            </div>
-          </div>
-          <h3 class="proj-name">ETHERA</h3>
-          <p class="proj-desc">Tienda Shopify completa para marca de productos naturales colombiana. Tema custom, integración con colecciones, SEO local y experiencia de marca premium.</p>
-          <a href="https://github.com/naiusxs/landing-ethera" target="_blank" rel="noopener" class="proj-link">Ver repo →</a>
-        </div>
-      </article>
-
       <!-- IDM -->
       <article class="proj-card" data-cat="web">
-        <div class="proj-visual idm-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">Astro + Tailwind</span>
+        <div class="proj-img">
+          <img src="screenshots/idm.png" alt="IDM — Integral de Maquilas" loading="lazy">
+          <div class="proj-img-overlay">
+            <span class="proj-num">01</span>
           </div>
         </div>
         <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">Sitio Institucional B2B</span>
+          <div class="proj-top">
+            <span class="proj-tag">Sitio Institucional B2B</span>
             <div class="proj-chips">
-              <span class="chip">Astro</span>
-              <span class="chip">Tailwind</span>
-              <span class="chip">CMS</span>
+              <span>Astro</span><span>Tailwind</span><span>CMS</span>
             </div>
           </div>
           <h3 class="proj-name">IDM — Integral de Maquilas</h3>
-          <p class="proj-desc">Sitio institucional B2B para laboratorio de maquila en Cali. Contenido editable sin código, comparativo de competidores, flujo de conversión por WhatsApp.</p>
-          <a href="https://github.com/naiusxs/idm-web" target="_blank" rel="noopener" class="proj-link">Ver repo →</a>
+          <p class="proj-desc">Sitio institucional B2B para laboratorio de maquila en Cali. Contenido editable sin código, comparativo de competidores, flujo de conversión por WhatsApp y SEO optimizado.</p>
+          <div class="proj-foot">
+            <a href="https://github.com/naiusxs/idm-web" target="_blank" rel="noopener" class="proj-link">Ver repositorio ↗</a>
+          </div>
         </div>
       </article>
 
-      <!-- NUVO / SISTEMA RESTAURANTE -->
+      <!-- NUVO POS -->
       <article class="proj-card featured" data-cat="sistema">
-        <div class="proj-visual nuvo-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">React + Node.js</span>
+        <div class="proj-img">
+          <img src="screenshots/nuvo-dash.jpg" alt="NUVO Sistema POS" loading="lazy">
+          <div class="proj-img-overlay">
+            <span class="proj-num">02</span>
+            <span class="proj-badge">Featured</span>
           </div>
         </div>
         <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">Sistema POS · Multi-negocio</span>
+          <div class="proj-top">
+            <span class="proj-tag">Sistema POS · Multi-negocio</span>
             <div class="proj-chips">
-              <span class="chip">React</span>
-              <span class="chip">Node.js</span>
-              <span class="chip">PostgreSQL</span>
-              <span class="chip">Docker</span>
-              <span class="chip">Socket.IO</span>
+              <span>React</span><span>Node.js</span><span>PostgreSQL</span><span>Docker</span>
             </div>
           </div>
           <h3 class="proj-name">NUVO — Sistema POS</h3>
-          <p class="proj-desc">Monorepo multi-tenant para restaurantes y negocios. Un solo despliegue atiende múltiples locales con Row Level Security. Módulos: admin, caja, pedidos y cocina en tiempo real.</p>
-          <span class="proj-link muted">Proyecto privado</span>
+          <p class="proj-desc">Monorepo multi-tenant para restaurantes. Un solo despliegue atiende múltiples locales con Row Level Security. Módulos: admin, caja, pedidos y cocina en tiempo real con Socket.IO.</p>
+          <div class="proj-foot">
+            <span class="proj-private">Proyecto privado</span>
+          </div>
         </div>
       </article>
 
-      <!-- CLUB VIAJEROS VIP -->
-      <article class="proj-card" data-cat="sistema">
-        <div class="proj-visual club-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">Web App</span>
+      <!-- ETHERA SHOPIFY -->
+      <article class="proj-card" data-cat="ecommerce">
+        <div class="proj-img">
+          <img src="screenshots/ethera-landing.webp" alt="ETHERA Shopify" loading="lazy">
+          <div class="proj-img-overlay">
+            <span class="proj-num">03</span>
           </div>
         </div>
         <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">Plataforma Web</span>
+          <div class="proj-top">
+            <span class="proj-tag">E-Commerce</span>
             <div class="proj-chips">
-              <span class="chip">Autenticación</span>
-              <span class="chip">Pagos</span>
-              <span class="chip">Panel Admin</span>
+              <span>Shopify</span><span>Liquid</span><span>Branding</span>
             </div>
           </div>
-          <h3 class="proj-name">Club Viajeros VIP · QuoVadis</h3>
-          <p class="proj-desc">Registro de afiliados, autenticación segura y panel de administración con integración de pagos para club de viajeros.</p>
-          <span class="proj-link muted">Proyecto privado</span>
+          <h3 class="proj-name">ETHERA — Tienda Shopify</h3>
+          <p class="proj-desc">Tienda Shopify completa para marca de productos naturales colombiana. Tema custom, landing pages por producto, integración con colecciones y experiencia de marca premium.</p>
+          <div class="proj-foot">
+            <a href="https://github.com/naiusxs/landing-ethera" target="_blank" rel="noopener" class="proj-link">Ver repositorio ↗</a>
+          </div>
         </div>
       </article>
 
       <!-- SIPRODACA -->
       <article class="proj-card featured" data-cat="sistema">
-        <div class="proj-visual sipro-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">Sistema ERP</span>
+        <div class="proj-img">
+          <img src="screenshots/siprodaca.png" alt="SIPRODACA Sistema ERP" loading="lazy">
+          <div class="proj-img-overlay">
+            <span class="proj-num">04</span>
+            <span class="proj-badge">Featured</span>
           </div>
         </div>
         <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">Sistema de Gestión</span>
+          <div class="proj-top">
+            <span class="proj-tag">Sistema ERP</span>
             <div class="proj-chips">
-              <span class="chip">SQL</span>
-              <span class="chip">Backend</span>
-              <span class="chip">Reportes</span>
+              <span>SQL</span><span>Backend</span><span>Reportes</span>
             </div>
           </div>
           <h3 class="proj-name">SIPRODACA</h3>
-          <p class="proj-desc">Análisis, rediseño e implementación de sistema de gestión empresarial. Migraciones SQL, seguridad, reportes y nueva UI. Proyecto de auditoría y modernización.</p>
-          <span class="proj-link muted">Proyecto privado</span>
+          <p class="proj-desc">Análisis, rediseño e implementación de sistema ERP empresarial. Migraciones SQL, auditoría de seguridad, rediseño de UI y modernización completa de la plataforma.</p>
+          <div class="proj-foot">
+            <span class="proj-private">Proyecto privado</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- CLUB VIAJEROS VIP -->
+      <article class="proj-card" data-cat="sistema">
+        <div class="proj-img">
+          <img src="screenshots/club-viajeros.jpg" alt="Club Viajeros VIP" loading="lazy">
+          <div class="proj-img-overlay">
+            <span class="proj-num">05</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-tag">Plataforma Web</span>
+            <div class="proj-chips">
+              <span>Autenticación</span><span>Pagos</span><span>Admin</span>
+            </div>
+          </div>
+          <h3 class="proj-name">Club Viajeros VIP · QuoVadis</h3>
+          <p class="proj-desc">Plataforma de registro de afiliados con autenticación segura, panel de administración y sistema de pagos integrado para club de viajeros.</p>
+          <div class="proj-foot">
+            <span class="proj-private">Proyecto privado</span>
+          </div>
         </div>
       </article>
 
       <!-- BANCAMIGA CONECTA -->
       <article class="proj-card" data-cat="web">
-        <div class="proj-visual banca-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">Vanilla JS</span>
+        <div class="proj-img no-screenshot">
+          <div class="proj-img-placeholder">
+            <span class="placeholder-title">Bancamiga<br>Conecta</span>
+            <span class="placeholder-sub">Fintech · Venezuela</span>
+          </div>
+          <div class="proj-img-overlay">
+            <span class="proj-num">06</span>
           </div>
         </div>
         <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">Aplicación Web</span>
+          <div class="proj-top">
+            <span class="proj-tag">Aplicación Web</span>
             <div class="proj-chips">
-              <span class="chip">HTML/CSS</span>
-              <span class="chip">JavaScript</span>
-              <span class="chip">Fintech</span>
+              <span>HTML/CSS</span><span>JavaScript</span><span>Fintech</span>
             </div>
           </div>
           <h3 class="proj-name">Bancamiga Conecta</h3>
-          <p class="proj-desc">Aplicación web para plataforma bancaria venezolana. Interfaz de gestión financiera y conectividad de servicios.</p>
-          <a href="https://github.com/naiusxs/bancamiga-conecta" target="_blank" rel="noopener" class="proj-link">Ver repo →</a>
+          <p class="proj-desc">Aplicación web para plataforma bancaria venezolana. Interfaz de gestión financiera y conectividad de servicios para clientes del banco.</p>
+          <div class="proj-foot">
+            <a href="https://github.com/naiusxs/bancamiga-conecta" target="_blank" rel="noopener" class="proj-link">Ver repositorio ↗</a>
+          </div>
         </div>
       </article>
 
-      <!-- ORBITA -->
-      <article class="proj-card" data-cat="sistema">
-        <div class="proj-visual orbita-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">Infraestructura</span>
-          </div>
-        </div>
-        <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">Sistema · Infraestructura</span>
-            <div class="proj-chips">
-              <span class="chip">Scripts</span>
-              <span class="chip">Docs</span>
-              <span class="chip">Backend</span>
+      <!-- BOTIA IA -->
+      <article class="proj-card featured" data-cat="ia">
+        <div class="proj-img no-screenshot">
+          <div class="proj-img-placeholder dark-blue">
+            <span class="placeholder-title">BOTIA</span>
+            <span class="placeholder-sub">Agente IA · WhatsApp</span>
+            <div class="placeholder-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
             </div>
           </div>
-          <h3 class="proj-name">ORBITA</h3>
-          <p class="proj-desc">Sistema de administración e infraestructura con documentación técnica, scripts de automatización y análisis de seguridad.</p>
-          <span class="proj-link muted">Proyecto privado</span>
-        </div>
-      </article>
-
-      <!-- BOTIA / AGENTE IA -->
-      <article class="proj-card featured" data-cat="ia">
-        <div class="proj-visual botia-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">IA · Agente de Ventas</span>
+          <div class="proj-img-overlay">
+            <span class="proj-num">07</span>
+            <span class="proj-badge">Featured</span>
           </div>
         </div>
         <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">IA & Automatización</span>
+          <div class="proj-top">
+            <span class="proj-tag">IA & Automatización</span>
             <div class="proj-chips">
-              <span class="chip">IA</span>
-              <span class="chip">WhatsApp</span>
-              <span class="chip">Ventas</span>
+              <span>IA</span><span>WhatsApp API</span><span>CRM</span>
             </div>
           </div>
           <h3 class="proj-name">BOTIA — Agente IA de Ventas</h3>
-          <p class="proj-desc">Agente de ventas con inteligencia artificial para automatizar respuestas, calificar leads y cerrar ventas por WhatsApp sin intervención humana.</p>
-          <span class="proj-link muted">Proyecto privado</span>
+          <p class="proj-desc">Agente de ventas con inteligencia artificial que automatiza respuestas, califica leads y cierra ventas por WhatsApp Business las 24 horas sin intervención humana.</p>
+          <div class="proj-foot">
+            <span class="proj-private">Proyecto privado</span>
+          </div>
         </div>
       </article>
 
-      <!-- CHAT EMPRESARIAL / CHATWOOT -->
+      <!-- CHAT EMPRESARIAL -->
       <article class="proj-card" data-cat="ia">
-        <div class="proj-visual chat-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">Chatwoot · API</span>
+        <div class="proj-img no-screenshot">
+          <div class="proj-img-placeholder dark-green">
+            <span class="placeholder-title">Chat<br>Empresarial</span>
+            <span class="placeholder-sub">Chatwoot · Multi-canal</span>
+            <div class="placeholder-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M17 2H7a5 5 0 00-5 5v10a5 5 0 005 5h10a5 5 0 005-5V7a5 5 0 00-5-5z"/><path d="M8 12h8M8 8h5"/></svg>
+            </div>
+          </div>
+          <div class="proj-img-overlay">
+            <span class="proj-num">08</span>
           </div>
         </div>
         <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">Integración IA</span>
+          <div class="proj-top">
+            <span class="proj-tag">Integración IA</span>
             <div class="proj-chips">
-              <span class="chip">Chatwoot</span>
-              <span class="chip">Ruby</span>
-              <span class="chip">Webhooks</span>
+              <span>Chatwoot</span><span>WhatsApp</span><span>Instagram</span>
             </div>
           </div>
           <h3 class="proj-name">Chat Empresarial · IDM</h3>
-          <p class="proj-desc">Implementación completa de Chatwoot para soporte empresarial. Integración con Instagram, Facebook y WhatsApp Business API, webhooks y análisis de rentabilidad.</p>
-          <span class="proj-link muted">Proyecto privado</span>
+          <p class="proj-desc">Implementación completa de Chatwoot para soporte empresarial omnicanal. Integración con Instagram, Facebook y WhatsApp Business API con análisis de rentabilidad.</p>
+          <div class="proj-foot">
+            <span class="proj-private">Proyecto privado</span>
+          </div>
         </div>
       </article>
 
-      <!-- SCRAPPING US3 -->
-      <article class="proj-card" data-cat="auto">
-        <div class="proj-visual scraping-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">Scraping · Python</span>
-          </div>
-        </div>
-        <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">Automatización</span>
-            <div class="proj-chips">
-              <span class="chip">Python</span>
-              <span class="chip">Web Scraping</span>
-              <span class="chip">Datos</span>
+      <!-- GYS FLY -->
+      <article class="proj-card" data-cat="sistema">
+        <div class="proj-img no-screenshot">
+          <div class="proj-img-placeholder dark-brown">
+            <span class="placeholder-title">GYS Fly</span>
+            <span class="placeholder-sub">Gestión · Logística Aérea</span>
+            <div class="placeholder-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
             </div>
           </div>
-          <h3 class="proj-name">Scraping US3</h3>
-          <p class="proj-desc">Extracción automatizada de datos para US3 Studio. Scraping inteligente, limpieza de datos y exportación estructurada para análisis de negocio.</p>
-          <span class="proj-link muted">Proyecto privado</span>
-        </div>
-      </article>
-
-      <!-- GYSFLY SISTEMA -->
-      <article class="proj-card" data-cat="sistema">
-        <div class="proj-visual gys-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">Sistema de Gestión</span>
+          <div class="proj-img-overlay">
+            <span class="proj-num">09</span>
           </div>
         </div>
         <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">Sistema Empresarial</span>
+          <div class="proj-top">
+            <span class="proj-tag">Sistema Empresarial</span>
             <div class="proj-chips">
-              <span class="chip">Ventas</span>
-              <span class="chip">Cobros</span>
-              <span class="chip">Caja</span>
+              <span>Ventas</span><span>Cobros</span><span>Caja</span>
             </div>
           </div>
           <h3 class="proj-name">GYS Fly — Gestión de Ventas</h3>
-          <p class="proj-desc">Sistema de gestión de ventas, cobros y caja para empresa de logística aérea. Control de clientes, cuentas por cobrar y reportes financieros.</p>
-          <span class="proj-link muted">Proyecto privado</span>
+          <p class="proj-desc">Sistema de gestión de ventas, cobros y caja para empresa de logística aérea. Control de clientes, cuentas por cobrar y reportes financieros en tiempo real.</p>
+          <div class="proj-foot">
+            <span class="proj-private">Proyecto privado</span>
+          </div>
         </div>
       </article>
 
-      <!-- LANDING ETHERA INOFEM -->
+      <!-- IDM RESPONSIVE -->
       <article class="proj-card" data-cat="web">
-        <div class="proj-visual inofem-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">Landing Page</span>
+        <div class="proj-img">
+          <img src="screenshots/idm-responsive.png" alt="IDM Responsive" loading="lazy">
+          <div class="proj-img-overlay">
+            <span class="proj-num">10</span>
           </div>
         </div>
         <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">Landing Page</span>
+          <div class="proj-top">
+            <span class="proj-tag">Landing Page</span>
             <div class="proj-chips">
-              <span class="chip">HTML/CSS</span>
-              <span class="chip">JS</span>
-              <span class="chip">Shopify</span>
+              <span>HTML/CSS</span><span>JS</span><span>Shopify</span>
             </div>
           </div>
           <h3 class="proj-name">Landing ETHERA · INOFEM</h3>
-          <p class="proj-desc">Landing page de producto para línea INOFEM de ETHERA, con integración directa a Shopify. Diseño orientado a conversión con animaciones y video.</p>
-          <a href="https://github.com/naiusxs/landing-ethera-inofem" target="_blank" rel="noopener" class="proj-link">Ver repo →</a>
+          <p class="proj-desc">Landing page de producto para línea INOFEM de ETHERA, con integración directa a Shopify, animaciones, video de fondo y diseño orientado a conversión.</p>
+          <div class="proj-foot">
+            <a href="https://github.com/naiusxs/landing-ethera-inofem" target="_blank" rel="noopener" class="proj-link">Ver repositorio ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- SCRAPING -->
+      <article class="proj-card" data-cat="auto">
+        <div class="proj-img no-screenshot">
+          <div class="proj-img-placeholder dark-mono">
+            <span class="placeholder-title">Scraping<br>US3</span>
+            <span class="placeholder-sub">Python · Extracción de datos</span>
+            <div class="placeholder-code">
+              <span>$ python scraper.py</span>
+              <span>✓ 4,821 registros</span>
+              <span>✓ Exportado a .csv</span>
+            </div>
+          </div>
+          <div class="proj-img-overlay">
+            <span class="proj-num">11</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-tag">Automatización</span>
+            <div class="proj-chips">
+              <span>Python</span><span>Web Scraping</span><span>Datos</span>
+            </div>
+          </div>
+          <h3 class="proj-name">Scraping US3</h3>
+          <p class="proj-desc">Extracción automatizada de datos para US3 Studio. Scraping inteligente, limpieza y normalización de datos, exportación estructurada para análisis de negocio.</p>
+          <div class="proj-foot">
+            <span class="proj-private">Proyecto privado</span>
+          </div>
         </div>
       </article>
 
       <!-- SIMPOSIO UAM -->
       <article class="proj-card" data-cat="web">
-        <div class="proj-visual simposio-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">Evento Web</span>
+        <div class="proj-img no-screenshot">
+          <div class="proj-img-placeholder dark-navy">
+            <span class="placeholder-title">Simposio<br>UAM</span>
+            <span class="placeholder-sub">Universidad Autónoma<br>de Manizales</span>
+          </div>
+          <div class="proj-img-overlay">
+            <span class="proj-num">12</span>
           </div>
         </div>
         <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">Sitio de Evento</span>
+          <div class="proj-top">
+            <span class="proj-tag">Sitio de Evento</span>
             <div class="proj-chips">
-              <span class="chip">HTML/CSS</span>
-              <span class="chip">JS</span>
-              <span class="chip">Responsive</span>
+              <span>HTML/CSS</span><span>JS</span><span>Responsive</span>
             </div>
           </div>
           <h3 class="proj-name">Simposio UAM</h3>
-          <p class="proj-desc">Sitio web oficial para simposio académico de la Universidad Autónoma de Manizales. Programa, ponentes, registro y transmisión en vivo.</p>
-          <a href="https://github.com/naiusxs/simposio-uam" target="_blank" rel="noopener" class="proj-link">Ver repo →</a>
+          <p class="proj-desc">Sitio web oficial para simposio académico de la Universidad Autónoma de Manizales. Programa, ponentes, registro y sección de transmisión en vivo.</p>
+          <div class="proj-foot">
+            <a href="https://github.com/naiusxs/simposio-uam" target="_blank" rel="noopener" class="proj-link">Ver repositorio ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ORBITA -->
+      <article class="proj-card" data-cat="sistema">
+        <div class="proj-img no-screenshot">
+          <div class="proj-img-placeholder dark-mono">
+            <span class="placeholder-title">ORBITA</span>
+            <span class="placeholder-sub">Infraestructura · Backend</span>
+            <div class="placeholder-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            </div>
+          </div>
+          <div class="proj-img-overlay">
+            <span class="proj-num">13</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-tag">Infraestructura</span>
+            <div class="proj-chips">
+              <span>Scripts</span><span>Seguridad</span><span>Backend</span>
+            </div>
+          </div>
+          <h3 class="proj-name">ORBITA</h3>
+          <p class="proj-desc">Sistema de administración e infraestructura con documentación técnica completa, scripts de automatización y análisis de seguridad para operaciones críticas.</p>
+          <div class="proj-foot">
+            <span class="proj-private">Proyecto privado</span>
+          </div>
         </div>
       </article>
 
       <!-- AURA -->
       <article class="proj-card" data-cat="web">
-        <div class="proj-visual aura-bg">
-          <div class="proj-visual-inner">
-            <span class="proj-tech-badge">Web App</span>
+        <div class="proj-img no-screenshot">
+          <div class="proj-img-placeholder dark-teal">
+            <span class="placeholder-title">Aura</span>
+            <span class="placeholder-sub">Web App · React</span>
+            <div class="placeholder-icon">
+              <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+          </div>
+          <div class="proj-img-overlay">
+            <span class="proj-num">14</span>
           </div>
         </div>
         <div class="proj-body">
-          <div class="proj-meta">
-            <span class="proj-cat">Aplicación Web</span>
+          <div class="proj-top">
+            <span class="proj-tag">Aplicación Web</span>
             <div class="proj-chips">
-              <span class="chip">React</span>
-              <span class="chip">Tailwind</span>
-              <span class="chip">Vite</span>
+              <span>React</span><span>Tailwind</span><span>Vite</span>
             </div>
           </div>
           <h3 class="proj-name">Aura</h3>
           <p class="proj-desc">Aplicación web moderna con interfaz React. UI orientada a experiencia de usuario, con diseño limpio y componentes reutilizables.</p>
-          <span class="proj-link muted">Proyecto privado</span>
+          <div class="proj-foot">
+            <span class="proj-private">Proyecto privado</span>
+          </div>
         </div>
       </article>
 
     </div>
   </section>
 
-  <!-- SERVICIOS Y PRECIOS -->
+  <!-- SERVICIOS -->
   <section class="services-section" id="servicios">
-    <div class="section-header">
-      <span class="section-eyebrow">Lo que hago</span>
-      <h2 class="section-title">Servicios & Precios</h2>
-      <p class="section-sub">Precios de referencia en el mercado colombiano. Cada proyecto se cotiza según su alcance real.</p>
+    <div class="sec-head">
+      <div class="sec-head-left">
+        <span class="sec-label">02 — Servicios</span>
+        <h2 class="sec-title">¿Qué necesita<br>tu negocio?</h2>
+      </div>
+      <p class="services-note">Precios de referencia en el mercado colombiano.<br>Cotización exacta en menos de 24 horas.</p>
     </div>
 
     <div class="services-grid">
 
-      <div class="service-card">
-        <div class="service-icon">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+      <div class="svc-card">
+        <div class="svc-head">
+          <span class="svc-num">01</span>
+          <h3 class="svc-name">Landing Page</h3>
         </div>
-        <h3 class="service-name">Landing Page</h3>
-        <p class="service-desc">Página de aterrizaje diseñada para convertir visitantes en clientes. Responsive, rápida y con formulario o botón de acción directo.</p>
-        <div class="service-features">
-          <span>✓ Diseño custom</span>
-          <span>✓ Responsive</span>
-          <span>✓ SEO básico</span>
-          <span>✓ Entrega en 5–7 días</span>
-        </div>
-        <div class="service-price">
-          <span class="price-from">Desde</span>
-          <span class="price-amount">$1.500.000</span>
-          <span class="price-currency">COP</span>
-        </div>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
-        </div>
-        <h3 class="service-name">Sitio Institucional / Empresarial</h3>
-        <p class="service-desc">Sitio web completo para tu empresa o marca. Múltiples secciones, contenido editable, blog opcional y optimización para buscadores.</p>
-        <div class="service-features">
-          <span>✓ Hasta 8 secciones</span>
-          <span>✓ Panel de contenido</span>
-          <span>✓ SEO avanzado</span>
-          <span>✓ Integración WhatsApp</span>
-        </div>
-        <div class="service-price">
-          <span class="price-from">Desde</span>
-          <span class="price-amount">$2.500.000</span>
-          <span class="price-currency">COP</span>
+        <p class="svc-desc">Página de aterrizaje diseñada para convertir. Responsive, veloz, con formulario o botón de acción directo al cliente.</p>
+        <ul class="svc-features">
+          <li>Diseño custom</li>
+          <li>100% responsive</li>
+          <li>SEO básico incluido</li>
+          <li>Entrega en 5–7 días</li>
+        </ul>
+        <div class="svc-price">
+          <span class="price-label">Desde</span>
+          <span class="price-value">$1.500.000</span>
+          <span class="price-cur">COP</span>
         </div>
       </div>
 
-      <div class="service-card highlight">
-        <div class="highlight-badge">Más solicitado</div>
-        <div class="service-icon">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 01-8 0"/></svg>
+      <div class="svc-card">
+        <div class="svc-head">
+          <span class="svc-num">02</span>
+          <h3 class="svc-name">Sitio Institucional</h3>
         </div>
-        <h3 class="service-name">Tienda E-Commerce / Shopify</h3>
-        <p class="service-desc">Tu tienda online lista para vender. Catálogo de productos, carrito, pagos en línea, gestión de inventario y pasarelas de pago colombianas.</p>
-        <div class="service-features">
-          <span>✓ Shopify o custom</span>
-          <span>✓ Pasarelas CO (PSE, Nequi)</span>
-          <span>✓ Gestión de inventario</span>
-          <span>✓ Integración redes sociales</span>
-        </div>
-        <div class="service-price">
-          <span class="price-from">Desde</span>
-          <span class="price-amount">$4.000.000</span>
-          <span class="price-currency">COP</span>
-        </div>
-      </div>
-
-      <div class="service-card highlight">
-        <div class="highlight-badge">Alta demanda</div>
-        <div class="service-icon">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-        </div>
-        <h3 class="service-name">Sistema / Web App a Medida</h3>
-        <p class="service-desc">Aplicaciones web personalizadas para tu operación. POS, gestión de clientes, facturación, reportes, roles de usuario y paneles en tiempo real.</p>
-        <div class="service-features">
-          <span>✓ Base de datos propia</span>
-          <span>✓ Roles y permisos</span>
-          <span>✓ Reportes y dashboards</span>
-          <span>✓ Deploy en la nube</span>
-        </div>
-        <div class="service-price">
-          <span class="price-from">Desde</span>
-          <span class="price-amount">$8.000.000</span>
-          <span class="price-currency">COP</span>
+        <p class="svc-desc">Sitio web completo para tu empresa. Múltiples secciones, contenido editable, integración WhatsApp y SEO avanzado.</p>
+        <ul class="svc-features">
+          <li>Hasta 8 secciones</li>
+          <li>Panel de contenido</li>
+          <li>SEO avanzado</li>
+          <li>Dominio + hosting incluido (1 año)</li>
+        </ul>
+        <div class="svc-price">
+          <span class="price-label">Desde</span>
+          <span class="price-value">$2.500.000</span>
+          <span class="price-cur">COP</span>
         </div>
       </div>
 
-      <div class="service-card">
-        <div class="service-icon">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+      <div class="svc-card highlight">
+        <div class="svc-badge">Más solicitado</div>
+        <div class="svc-head">
+          <span class="svc-num">03</span>
+          <h3 class="svc-name">Tienda E-Commerce</h3>
         </div>
-        <h3 class="service-name">Bot IA / Agente de Ventas</h3>
-        <p class="service-desc">Automatiza tus ventas con un agente inteligente en WhatsApp o tu web. Califica leads, responde preguntas y cierra ventas las 24 horas.</p>
-        <div class="service-features">
-          <span>✓ WhatsApp Business API</span>
-          <span>✓ Entrenamiento a tu negocio</span>
-          <span>✓ Panel de seguimiento</span>
-          <span>✓ Integración CRM</span>
-        </div>
-        <div class="service-price">
-          <span class="price-from">Desde</span>
-          <span class="price-amount">$3.500.000</span>
-          <span class="price-currency">COP</span>
-        </div>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-        </div>
-        <h3 class="service-name">Automatización & Scraping</h3>
-        <p class="service-desc">Scripts a medida para extraer datos, automatizar procesos repetitivos, integrar APIs y sincronizar información entre plataformas.</p>
-        <div class="service-features">
-          <span>✓ Python / Node.js</span>
-          <span>✓ Extracción de datos</span>
-          <span>✓ Integración de APIs</span>
-          <span>✓ Programación de tareas</span>
-        </div>
-        <div class="service-price">
-          <span class="price-from">Desde</span>
-          <span class="price-amount">$1.500.000</span>
-          <span class="price-currency">COP</span>
+        <p class="svc-desc">Tu tienda online lista para vender. Catálogo, carrito, pagos PSE / Nequi y gestión de inventario completa.</p>
+        <ul class="svc-features">
+          <li>Shopify o desarrollo custom</li>
+          <li>Pasarelas CO (PSE, Nequi)</li>
+          <li>Gestión de inventario</li>
+          <li>Integración redes sociales</li>
+        </ul>
+        <div class="svc-price">
+          <span class="price-label">Desde</span>
+          <span class="price-value">$4.000.000</span>
+          <span class="price-cur">COP</span>
         </div>
       </div>
 
-    </div>
+      <div class="svc-card highlight">
+        <div class="svc-badge">Alta demanda</div>
+        <div class="svc-head">
+          <span class="svc-num">04</span>
+          <h3 class="svc-name">Sistema / Web App</h3>
+        </div>
+        <p class="svc-desc">Aplicaciones web a medida: POS, gestión de clientes, facturación, roles de usuario y dashboards en tiempo real.</p>
+        <ul class="svc-features">
+          <li>Base de datos propia</li>
+          <li>Roles y permisos</li>
+          <li>Reportes y dashboards</li>
+          <li>Deploy en la nube</li>
+        </ul>
+        <div class="svc-price">
+          <span class="price-label">Desde</span>
+          <span class="price-value">$8.000.000</span>
+          <span class="price-cur">COP</span>
+        </div>
+      </div>
 
-    <div class="pricing-note">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
-      <span>Los precios son de referencia. Escríbeme y te envío una cotización exacta para tu proyecto en menos de 24 horas.</span>
+      <div class="svc-card">
+        <div class="svc-head">
+          <span class="svc-num">05</span>
+          <h3 class="svc-name">Bot IA / Agente de Ventas</h3>
+        </div>
+        <p class="svc-desc">Automatiza tus ventas con un agente IA en WhatsApp. Califica leads, responde preguntas y cierra ventas las 24 horas.</p>
+        <ul class="svc-features">
+          <li>WhatsApp Business API</li>
+          <li>Entrenado a tu negocio</li>
+          <li>Panel de seguimiento</li>
+          <li>Integración CRM</li>
+        </ul>
+        <div class="svc-price">
+          <span class="price-label">Desde</span>
+          <span class="price-value">$3.500.000</span>
+          <span class="price-cur">COP</span>
+        </div>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-head">
+          <span class="svc-num">06</span>
+          <h3 class="svc-name">Automatización & Scraping</h3>
+        </div>
+        <p class="svc-desc">Scripts para extraer datos, automatizar procesos repetitivos, integrar APIs y sincronizar información entre plataformas.</p>
+        <ul class="svc-features">
+          <li>Python / Node.js</li>
+          <li>Extracción de datos</li>
+          <li>Integración de APIs</li>
+          <li>Programación de tareas</li>
+        </ul>
+        <div class="svc-price">
+          <span class="price-label">Desde</span>
+          <span class="price-value">$1.500.000</span>
+          <span class="price-cur">COP</span>
+        </div>
+      </div>
+
     </div>
   </section>
 
   <!-- CONTACTO -->
   <section class="contact-section" id="contacto">
     <div class="contact-inner">
-      <span class="section-eyebrow">¿Tienes un proyecto?</span>
-      <h2 class="contact-title">Hablemos</h2>
-      <p class="contact-sub">Estoy disponible para proyectos freelance en Colombia y Latinoamérica. Respondo en menos de 24 horas.</p>
-      <div class="contact-actions">
-        <a href="https://wa.me/584145551234?text=Hola%20Bracho%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="btn-whatsapp">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          WhatsApp
+      <div class="contact-left">
+        <span class="sec-label">03 — Contacto</span>
+        <h2 class="contact-title">¿Tienes un<br>proyecto?</h2>
+        <p class="contact-sub">Escríbeme y recibe una cotización detallada en menos de 24 horas. Trabajo con clientes en Colombia y toda Latinoamérica.</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="ci-label">WhatsApp</span>
+            <span class="ci-val">+57 315 751 6358</span>
+          </div>
+          <div class="contact-item">
+            <span class="ci-label">Email</span>
+            <span class="ci-val">joelbracho.sw@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <span class="ci-label">GitHub</span>
+            <span class="ci-val">github.com/naiusxs</span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-right">
+        <a href="https://wa.me/573157516358?text=Hola%20Bracho%2C%20vi%20tu%20portafolio%20y%20quiero%20cotizar%20un%20proyecto" target="_blank" rel="noopener" class="cta-whatsapp">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Escribir por WhatsApp
         </a>
-        <a href="mailto:joelbracho.sw@gmail.com" class="btn-email">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
-          Email
-        </a>
-        <a href="https://github.com/naiusxs" target="_blank" rel="noopener" class="btn-github-contact">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-          GitHub
+        <a href="mailto:joelbracho.sw@gmail.com" class="cta-email">
+          Enviar email
         </a>
       </div>
     </div>
@@ -559,8 +637,9 @@
 
   <!-- FOOTER -->
   <footer class="footer">
-    <span>© 2026 NaiusX · Bracho. Hecho con código.</span>
-    <span class="footer-stack">React · Node.js · Astro · Shopify</span>
+    <span class="footer-name">NaiusX · Bracho © 2026</span>
+    <span class="footer-stack">React · Node.js · Astro · Shopify · Python</span>
+    <a href="https://github.com/naiusxs" target="_blank" rel="noopener" class="footer-gh">GitHub ↗</a>
   </footer>
 
   <div class="cursor" aria-hidden="true"></div>
